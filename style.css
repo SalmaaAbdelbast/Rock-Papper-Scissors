@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    font-size: 20px;
+    margin: 20px;
+    background-color: rgb(25,25,25);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.title{
+    font-size: 40px;
+    font-weight: bold;
+    position: relative;
+    margin-top: 30px;
+    
+}
+.move-icon{
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.buttons-container {
+    display: flex;
+    gap: 15px; 
+    margin-bottom: 40px;
+    margin-top: 70px;
+}
+
+.move-button{
+    background-color: transparent;
+    border: 3px solid white;
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    margin-right: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3 ease-in;
+
+}
+.move-button:hover {
+    background-color: rgba(0, 0, 0, 0.997);
+    transform: scale(1.1);  
+}
+.move-icon {
+    height: 50px;
+}
+.result{
+    font-size: 25px;
+    font-weight: bold;
+    /* margin-top: 50px ; */
+    margin: 20px 0;
+
+}
+.score{
+    margin-top: 60px;
+    margin-bottom: 40px;
+    font-size: 18px;
+
+}
+.reset-score-button{
+    background-color: white;
+    border: none;
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 10px;
+    transform: 0.3s ease-in;
+    cursor: pointer;
+
+}
+.reset-score-button:hover {
+    background-color: rgba(0, 0, 0, 0.997);
+    color: white;
+}
